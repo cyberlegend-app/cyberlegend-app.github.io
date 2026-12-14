@@ -1,0 +1,23 @@
+:root{--bg:#0a2540;--card:#10304f;--line:#244a6e;--ink:#eef5ff;--mute:#a9bdd3;--fire:#ffb547;--sky:#7cc8ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Cairo,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+a{color:var(--sky)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:20px}
+nav.links{display:flex;gap:14px;flex-wrap:wrap;font-size:15px}
+nav.links a{color:var(--mute);text-decoration:none}nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--fire);color:#1a1a1a;font-weight:800;text-decoration:none}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.08;margin:0 0 10px}
+h2{font-size:26px;line-height:1.2;margin:40px 0 12px}
+h3{font-size:19px;margin:24px 0 6px}
+.mute{color:var(--mute)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:22px 0 36px;font-size:14px;color:var(--mute)}
+footer .row{display:flex;gap:16px;flex-wrap:wrap}
+.doc{max-width:760px}
+.doc p,.doc li{color:#dbe7f5}
+.lang-sw{font-size:14px}
+.brand img{flex:none}
